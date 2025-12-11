@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 54da18ba3126f1343924588562df72e0
+timeCreated: 1520008460
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 186231
+  packageName: Anime Cultist Character
+  packageVersion: 1.0
+  assetPath: Assets/CeltriusStudios/VRMShaders/MToon/MToon/Samples/Materials/Ground.mat
+  uploadId: 413532

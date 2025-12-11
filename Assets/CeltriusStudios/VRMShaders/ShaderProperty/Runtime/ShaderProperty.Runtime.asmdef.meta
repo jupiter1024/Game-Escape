@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 301b251fd9834274c9228e0532f444f7
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 186231
+  packageName: Anime Cultist Character
+  packageVersion: 1.0
+  assetPath: Assets/CeltriusStudios/VRMShaders/ShaderProperty/Runtime/ShaderProperty.Runtime.asmdef
+  uploadId: 413532

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 8c17b56f4bf084c47872edcb95237e4a
+timeCreated: 1535616926
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 186231
+  packageName: Anime Cultist Character
+  packageVersion: 1.0
+  assetPath: Assets/CeltriusStudios/VRMShaders/UniUnlit/Resources/UniUnlit.shader
+  uploadId: 413532

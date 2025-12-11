@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 084281ffd8b1b8e4a8605725d3b0760b
+timeCreated: 1514120022
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 186231
+  packageName: Anime Cultist Character
+  packageVersion: 1.0
+  assetPath: Assets/CeltriusStudios/VRMShaders/MToon/MToon/Resources/Shaders/MToonSM3.cginc
+  uploadId: 413532
